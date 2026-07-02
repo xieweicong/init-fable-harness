@@ -1,0 +1,8 @@
+{
+  "name": "fable-harness",
+  "displayName": "Fable Harness",
+  "description": "Audit any repository with a frontier model (Claude Fable 5) and generate an evidence-verified AI development harness — AGENTS.md, CLAUDE.md, layered docs, path-scoped rules, and a verification gate — calibrated so cheaper models (Sonnet/Haiku) can develop in the repo reliably.",
+  "version": "0.1.0",
+  "author": { "name": "Weicong Xie" },
+  "keywords": ["harness", "agents-md", "claude-md", "bootstrap", "cheap-model", "fable"]
+}

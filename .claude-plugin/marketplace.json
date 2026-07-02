@@ -1,0 +1,13 @@
+{
+  "name": "fable-harness-marketplace",
+  "description": "Marketplace for the fable-harness plugin: frontier-model repo audits that generate a cheap-model-ready AI development harness.",
+  "owner": { "name": "Weicong Xie" },
+  "plugins": [
+    {
+      "name": "fable-harness",
+      "source": "./",
+      "description": "Frontier-model repo audit that generates a cheap-model-ready AI development harness.",
+      "category": "productivity"
+    }
+  ]
+}
